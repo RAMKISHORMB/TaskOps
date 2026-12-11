@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+.container {
+  max-width: 760px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+.card {
+  background: #111c33;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+input, select, button {
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #070b14;
+  color: #f8fafc;
+}
+button {
+  cursor: pointer;
+  background: #2563eb;
+  border-color: #3b82f6;
+  font-weight: 600;
+}
+button.secondary {
+  background: #1e293b;
+  border-color: #475569;
+}
